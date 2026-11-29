@@ -34,7 +34,7 @@ The whole site is **one file, `index.html`**. Its styles, scripts, content, poli
 | **Hero** | Tagline, intro and a live preview of the latest report |
 | **Partner organisations** | Partner logos |
 | **As featured in** | Publications that have covered NLTN, each opening its write-up |
-| **About us** | 01 From the Founder's Desk · 02 Our mission · 03 The Five Ps · 04 Recognition and milestones |
+| **About us** | 01 From the Founder's Desk · 02 Our mission · 03 The Five Ps |
 | **Events** | Upcoming and past events as cards, each opening a full write-up |
 | **News** | Press coverage, recognition, partnerships and industry news as cards, newest first, six at a time with "Show more" |
 | **Resources** | Reports, articles, guides and events with live previews, search, filters and "Show more" |
@@ -82,7 +82,7 @@ Search for `const RESOURCES`.
 | Field | Notes |
 |---|---|
 | `id` | The Drive file ID |
-| `tag` | `report`, `article`, `guide` or `event`. This sets the filter it appears under. News goes in `NEWS` instead (see below) |
+| `tag` | `report`, `article` or `guide`. This sets the filter it appears under. Events go in `EVENTS` and news in `NEWS` instead (see below) |
 | `date` | `YYYY-MM-DD`. Resources are sorted newest first. Shown as "Nov 2026"; add `day:true` to show "3 Nov 2026" |
 | `title` | Also becomes the resource's shareable link (see [Shareable links](#shareable-links)) |
 | `summary` | One short sentence shown under the title |
@@ -133,11 +133,13 @@ Example: the Next Generation Lawyer event uses `https://luma.com/embed/event/evt
 
 Each event also needs a write-up in `const POSTS` under the same `id`. Copy an existing one, such as `"spotdraft"`, and edit the text. Write-ups use plain HTML: `<p>`, `<h3>`, a `<dl>` for details, and `<blockquote class="pq">` for quotes.
 
-To list the event under Resources as well, add a line to `RESOURCES` with `kind:"post"`, `tag:"event"`, the same `id`, and `photo` set to the image.
+Events appear only in the Events section, not in Resources or News.
 
 When fewer than three upcoming events are listed, a "More events coming soon" card fills the space automatically.
 
 ### Add news and press coverage
+
+**Write news about NLTN in our own voice.** When we're the story (press coverage, awards, partnerships), say "we" and "our": *"THISDAY reported on our plans…"*, *"Our founder is one of…"*. Put the outlet's original headline in the write-up's details as **Headline**. News that isn't about us, like industry roundups, stays in the third person.
 
 News lives in its own list, `const NEWS`, and shows in the **News** section, not in Resources. Each item uses the same fields as a resource, with `tag:"news"` plus a `type`, the label shown on its card: `Press`, `Recognition`, `Partnership` or `Industry news`. A news item can be a Drive document (it gets a live preview like resources) or a write-up with an image (below).
 
@@ -147,9 +149,10 @@ News sites can't be shown inside the site's viewer, because they block it. So ea
 1. **Image:** add a compressed image (masthead and headline work well) to `const PRESS_IMG`, as a `data:image/webp;base64,…` string so the site stays a single file. A screenshot cropped to about 720 × 450 at WebP quality ~70 is usually 10–30 KB.
 2. **Write-up:** add an entry to `const POSTS`. Copy an existing one, such as `"press-vanguard"`, and edit the text, details and link.
 3. **News card:** add a line to `NEWS` with `kind:"post"`, `tag:"news"`, `type:"Press"`, `photo:PRESS_IMG.yourImage` and `photoPos:"top"`. Add `masthead:true` if the image shows the publication's masthead, so the card's labels don't cover it.
-4. **"As featured in" row:** add a button to `featured-row` with `data-open` set to the item's `id`.
+   **No image?** Leave out `photo` and add `wordmark:"Publication name"`. The card then shows the name on a brand-pattern cover. Several smaller outlets covering the same story can share one item that links to each (see `"press-more-coverage"`), so News doesn't fill up with near-identical cards.
+4. **"As featured in" row:** add the publication's name to `featured-row` as `<li><a href="#news">Name</a></li>`. The row links to the News section.
 
-Current coverage: Vanguard, THISDAY (online and print, page 37), Business Report and Love Nigeria Media, all November 2026.
+Current coverage (November 2026): Vanguard, THISDAY (online and print, page 37), Business Report, Love Nigeria Media, NaijaLife Magazine (two features), Ghana News 24, PoliticsNaija and Facts.ng.
 
 ### Change the homepage report preview
 
@@ -177,6 +180,24 @@ Search for `const POLICIES`. The Privacy policy, Terms of use and Cookie policy 
 
 ---
 
+## Keeping things in one place
+
+Each item lives in one section, so the site doesn't repeat itself:
+- **Events** (upcoming and past) only in Events
+- **News** (press, recognition, partnerships, industry news) only in News
+- **Research, articles and guides** only in Resources
+- **Documents opened from elsewhere**, such as the founder interview linked from About, go in `const OTHER_DOCS`. They then have a shareable link without appearing as a card
+
+## Search engines (SEO)
+
+Chioma's master keyword list is spread naturally through the page rather than repeated:
+- **Page title and description:** the `<title>` and `description` tags at the top of `index.html`. Keep the description under about 155 characters, or Google cuts it off.
+- **`keywords` meta tag:** holds the full master list. Google mostly ignores it, but it's a harmless record of the list.
+- **Visible text:** the hero, the Resources heading and description, the Founder's Desk and the Mission use the key phrases where they read naturally.
+- **Structured data:** the `application/ld+json` blocks near the top tell search engines about NLTN (as an NGO, with Chioma Wilson-Dike as founder), the Nigeria Legal Innovation Conference & Expo 2027, and the Next Generation Lawyer event. Update them when events change, and remove past events.
+
+**Limit of a one-page site:** links like `/#advancing-legaltech-nigeria` aren't separate pages to Google, and write-ups only load into the page when opened. Articles therefore help visitors but do little for search rankings. To rank articles in their own right, publish them as separate pages (e.g. `/articles/advancing-legal-technology-in-nigeria.html`).
+
 ## Shareable links
 
 Everything that opens in the viewer has its own address. Opening the link lands with that item already open. The **Copy link** button in the viewer copies it, and the browser's back button closes the viewer.
@@ -187,7 +208,9 @@ Everything that opens in the viewer has its own address. Opening the link lands 
 | `/#ltic` | LTIC 2.0 write-up |
 | `/#ltic-register` | LTIC 2.0 registration form |
 | `/#next-gen-lawyer` · `/#next-gen-lawyer-register` | The Next Generation Lawyer write-up and its Luma registration |
-| `/#nlicx-2027` | Nigeria Legal Innovation Conference & Expo (May 2027) |
+| `/#nlicx-2027` | Nigeria Legal Innovation Conference & Expo 2027 |
+| `/#advancing-legaltech-nigeria` | Article: Advancing Legal Technology in Nigeria |
+| `/#press-naijalife-profile` · `/#press-naijalife-future` · `/#press-more-coverage` | NaijaLife Magazine features, and coverage by Ghana News 24, PoliticsNaija and Facts.ng |
 | `/#press-vanguard` · `/#press-thisday` · `/#press-businessreport` · `/#press-lovenigeria` | Press coverage write-ups |
 | `/#legal-geek` · `/#spotdraft` | Past event recaps |
 | `/#contract-automation-for-nigerian-smes` | Any resource: its title in lowercase, with hyphens |
