@@ -34,7 +34,7 @@ The whole site is **one file, `index.html`**. Its styles, scripts, content, poli
 | **Hero** | Tagline, intro and a live preview of the latest report |
 | **Partner organisations** | Partner logos |
 | **As featured in** | Publications that have covered NLTN, each opening its write-up |
-| **About us** | 01 From the Founder's Desk · 02 Our mission · 03 The Five Ps · 04 Recognition and milestones |
+| **About us** | 01 From the Founder's Desk · 02 Our mission · 03 The Five Ps |
 | **Events** | Upcoming and past events as cards, each opening a full write-up |
 | **News** | Press coverage, recognition, partnerships and industry news as cards, newest first, six at a time with "Show more" |
 | **Resources** | Reports, articles, guides and events with live previews, search, filters and "Show more" |
@@ -82,7 +82,7 @@ Search for `const RESOURCES`.
 | Field | Notes |
 |---|---|
 | `id` | The Drive file ID |
-| `tag` | `report`, `article`, `guide` or `event`. This sets the filter it appears under. News goes in `NEWS` instead (see below) |
+| `tag` | `report`, `article` or `guide`. This sets the filter it appears under. Events go in `EVENTS` and news in `NEWS` instead (see below) |
 | `date` | `YYYY-MM-DD`. Resources are sorted newest first. Shown as "Nov 2026"; add `day:true` to show "3 Nov 2026" |
 | `title` | Also becomes the resource's shareable link (see [Shareable links](#shareable-links)) |
 | `summary` | One short sentence shown under the title |
@@ -133,11 +133,13 @@ Example: the Next Generation Lawyer event uses `https://luma.com/embed/event/evt
 
 Each event also needs a write-up in `const POSTS` under the same `id`. Copy an existing one, such as `"spotdraft"`, and edit the text. Write-ups use plain HTML: `<p>`, `<h3>`, a `<dl>` for details, and `<blockquote class="pq">` for quotes.
 
-To list the event under Resources as well, add a line to `RESOURCES` with `kind:"post"`, `tag:"event"`, the same `id`, and `photo` set to the image.
+Events appear only in the Events section, not in Resources or News.
 
 When fewer than three upcoming events are listed, a "More events coming soon" card fills the space automatically.
 
 ### Add news and press coverage
+
+**Write news about NLTN in our own voice.** When we're the story (press coverage, awards, partnerships), say "we" and "our": *"THISDAY reported on our plans…"*, *"Our founder is one of…"*. Put the outlet's original headline in the write-up's details as **Headline**. News that isn't about us, like industry roundups, stays in the third person.
 
 News lives in its own list, `const NEWS`, and shows in the **News** section, not in Resources. Each item uses the same fields as a resource, with `tag:"news"` plus a `type`, the label shown on its card: `Press`, `Recognition`, `Partnership` or `Industry news`. A news item can be a Drive document (it gets a live preview like resources) or a write-up with an image (below).
 
@@ -147,7 +149,7 @@ News sites can't be shown inside the site's viewer, because they block it. So ea
 1. **Image:** add a compressed image (masthead and headline work well) to `const PRESS_IMG`, as a `data:image/webp;base64,…` string so the site stays a single file. A screenshot cropped to about 720 × 450 at WebP quality ~70 is usually 10–30 KB.
 2. **Write-up:** add an entry to `const POSTS`. Copy an existing one, such as `"press-vanguard"`, and edit the text, details and link.
 3. **News card:** add a line to `NEWS` with `kind:"post"`, `tag:"news"`, `type:"Press"`, `photo:PRESS_IMG.yourImage` and `photoPos:"top"`. Add `masthead:true` if the image shows the publication's masthead, so the card's labels don't cover it.
-4. **"As featured in" row:** add a button to `featured-row` with `data-open` set to the item's `id`.
+4. **"As featured in" row:** add the publication's name to `featured-row` as `<li><a href="#news">Name</a></li>`. The row links to the News section.
 
 Current coverage: Vanguard, THISDAY (online and print, page 37), Business Report and Love Nigeria Media, all November 2026.
 
@@ -176,6 +178,14 @@ Search for `const POLICIES`. The Privacy policy, Terms of use and Cookie policy 
 > ⚠️ The policies were drafted against the Nigeria Data Protection Act 2023 and GAID 2025, and describe what the site actually does. Have them reviewed by a qualified lawyer before launch, and again if the site starts collecting new data, such as adding analytics or a newsletter signup.
 
 ---
+
+## Keeping things in one place
+
+Each item lives in one section, so the site doesn't repeat itself:
+- **Events** (upcoming and past) only in Events
+- **News** (press, recognition, partnerships, industry news) only in News
+- **Research, articles and guides** only in Resources
+- **Documents opened from elsewhere**, such as the founder interview linked from About, go in `const OTHER_DOCS`. They then have a shareable link without appearing as a card
 
 ## Shareable links
 

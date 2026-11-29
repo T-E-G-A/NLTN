@@ -131,8 +131,8 @@ h1,h2,h3,h4{text-wrap:balance}
 .featured{padding:40px 0 8px}
 .featured .label{text-align:center;color:var(--greystone);margin:0 0 18px}
 .featured-row{list-style:none;margin:0 auto;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 40px;max-width:1080px}
-.featured-row button{background:none;border:0;padding:6px 2px;cursor:pointer;font:700 clamp(18px,1.9vw,24px)/1.2 var(--sans);letter-spacing:-.01em;color:var(--greystone);transition:color .2s;border-bottom:1.5px solid transparent}
-.featured-row button:hover{color:var(--carbon);border-bottom-color:var(--greenstone)}
+.featured-row a{text-decoration:none;display:inline-block;background:none;border:0;padding:6px 2px;cursor:pointer;font:700 clamp(18px,1.9vw,24px)/1.2 var(--sans);letter-spacing:-.01em;color:var(--greystone);transition:color .2s;border-bottom:1.5px solid transparent}
+.featured-row a:hover{color:var(--carbon);border-bottom-color:var(--greenstone)}
 @media (max-width:600px){.featured-row{gap:6px 24px}}
 .partners .label{text-align:center;color:var(--greystone);margin:0 0 28px}
 .partner-row{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);max-width:1080px}
@@ -471,10 +471,10 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
     <div class="wrap">
       <p class="label">As featured in</p>
       <ul class="featured-row">
-        <li><button type="button" data-open="press-vanguard">Vanguard</button></li>
-        <li><button type="button" data-open="press-thisday">THISDAY</button></li>
-        <li><button type="button" data-open="press-businessreport">Business Report</button></li>
-        <li><button type="button" data-open="press-lovenigeria">Love Nigeria Media</button></li>
+        <li><a href="#news">Vanguard</a></li>
+        <li><a href="#news">THISDAY</a></li>
+        <li><a href="#news">Business Report</a></li>
+        <li><a href="#news">Love Nigeria Media</a></li>
       </ul>
     </div>
   </section>
@@ -496,14 +496,13 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
         <div class="founder">
           <figure class="portrait">
             <div class="ph"><img src="https://i.ibb.co/N6nmnxXg/Chioma-Wilson-Dike-3.jpg" alt="Chioma Wilson-Dike, Founder of the Nigerian LegalTech Network" loading="lazy"></div>
-            <figcaption>Chioma Wilson-Dike, Founder, Nigerian LegalTech Network</figcaption>
           </figure>
           <div>
             <blockquote>Technology is not the biggest threat facing lawyers. Complacency is.</blockquote>
             <p class="who"><strong>Chioma Wilson-Dike</strong><span>Founder, NLTN and Lexlytic</span></p>
             <div class="body">
               <p>Chioma built her career across private legal practice, compliance and international regulatory environments. There she watched legal work become data-driven, automated and monitored in real time. Back home, many lawyers and law students weren't part of those conversations, because they lacked access, exposure and community. Ability was never the gap.</p>
-              <p>NLTN was founded to close that gap: one platform where lawyers, technologists, innovators, academics, regulators and students prepare together for the future of legal services, treating legal tech as a professional necessity rather than a niche interest.</p>
+              <p>She founded NLTN to close that gap: one platform where the whole profession prepares together for the future of legal services, treating legal tech as a professional necessity rather than a niche interest.</p>
               <button class="btn btn-solid" type="button" data-open="1Gztqt-cZgHedTrNJ4RPCjxHue9K03i2M">Read the full interview <span class="ms" aria-hidden="true">arrow_forward</span></button>
             </div>
           </div>
@@ -520,12 +519,7 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
           <div class="cols">
             <p class="lead">We want legal tech to become a normal part of legal education, legal practice and legal policy across Nigeria, and ultimately across Africa.</p>
             <p style="margin-top:20px">That means law students graduating with real exposure to emerging technology. It means lawyers in every part of the country, not only the major commercial centres, having access to modern tools. And it means firms, courts and regulators adopting innovation responsibly.</p>
-            <p>Africa faces its own legal, regulatory and access-to-justice challenges. We don't assume every solution has to come from elsewhere. NLTN exists to help build a generation of lawyers, founders, researchers and policymakers who create solutions for African legal systems and take them to the world.</p>
-            <div class="stats">
-              <div class="stat"><b>Education</b><span>Articles, reports and guides for practitioners and students</span></div>
-              <div class="stat"><b>Community</b><span>Events, challenges and conversations across the ecosystem</span></div>
-              <div class="stat"><b>Connection</b><span>Partnerships linking Nigeria to global legal innovation</span></div>
-            </div>
+            <p>Africa faces its own legal, regulatory and access-to-justice challenges. We don't assume every solution has to come from elsewhere. We exist to help build a generation that creates solutions for African legal systems and takes them to the world.</p>
           </div>
         </div>
       </div>
@@ -566,33 +560,6 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
           </div>
         </div>
       </div>
-
-      <!-- 04 Recognition -->
-      <div class="sub">
-        <div class="sub-index"><span class="label">04</span><span class="label">Recognition and milestones</span></div>
-        <ul class="rec">
-          <li>
-            <span class="label">Oct 2026</span>
-            <div><h4>Fireside chat at Legal Geek, London</h4><p>Our founder led a session on what winning legal AI adoption in emerging markets takes.</p></div>
-            <button class="link" type="button" data-open="legal-geek">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
-          </li>
-          <li>
-            <span class="label">2026</span>
-            <div><h4>ILTA Influential Women in Legal Tech</h4><p>Chioma Wilson-Dike featured in the 2026 ILTA Awards of Excellence publication, and in TechRound's Women in LegalTech list for 2026.</p></div>
-            <button class="link" type="button" data-open="1IIUd325mSl81F0UfkqCNjAGP438bqUt-">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
-          </li>
-          <li>
-            <span class="label">May 2026</span>
-            <div><h4>NLTN x SpotDraft fireside session</h4><p>A global virtual conversation on AI, legal operations and the future of in-house legal careers.</p></div>
-            <button class="link" type="button" data-open="spotdraft">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
-          </li>
-          <li>
-            <span class="label">2026</span>
-            <div><h4>Industry Partner, LegalTechTalk</h4><p>Bringing Nigeria and the wider African market into one of the world's leading legal innovation conferences.</p></div>
-            <button class="link" type="button" data-open="1ZW_oWNG6CKm1pNHw5pmSsZWaI8X1WCUR">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
-          </li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -602,16 +569,16 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
       <div class="section-head">
         <div>
           <span class="label">Events</span>
-          <h2>Events</h2>
+          <h2>Where the network meets</h2>
         </div>
         <p>Flagship events hosted in Nigeria, plus sessions with the global legal innovation community.</p>
       </div>
       <div class="ev-group">
-        <div class="ev-head"><h3>Upcoming</h3><span class="label" id="upCount"></span></div>
+        <div class="ev-head"><h3>Upcoming</h3></div>
         <div class="ev-grid" id="upcoming"></div>
       </div>
       <div class="ev-group">
-        <div class="ev-head"><h3>Past events</h3><span class="label" id="pastCount"></span></div>
+        <div class="ev-head"><h3>Past events</h3></div>
         <div class="ev-grid" id="past"></div>
       </div>
     </div>
@@ -623,7 +590,7 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
       <div class="section-head">
         <div>
           <span class="label">News</span>
-          <h2>In the news</h2>
+          <h2>What&#39;s happening</h2>
         </div>
         <p>Press coverage, recognition and announcements from across the network.</p>
       </div>
@@ -685,13 +652,12 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
           <a href="#partners">Partners</a>
         </nav>
         <div class="legal">
-          <small>© <span id="yr">2026</span> Nigerian LegalTech Network. The centre of Nigeria's legal tech ecosystem.</small>
+          <small>© <span id="yr">2026</span> Nigerian LegalTech Network</small>
           <div class="legal-links">
             <button type="button" data-open="privacy">Privacy policy</button>
             <button type="button" data-open="terms">Terms of use</button>
             <button type="button" data-open="cookies">Cookie policy</button>
             <button type="button" id="cookieSettings">Cookie settings</button>
-            <a href="mailto:hello@nigerianlegaltech.com">hello@nigerianlegaltech.com</a>
           </div>
         </div>
       </footer>
@@ -771,8 +737,8 @@ const POSTS = {
     <img class="hero-img" src="${PRESS_IMG.conference}" alt="Chioma Wilson-Dike, Founder of the Nigerian LegalTech Network">
     <span class="label" style="color:var(--greenstone)">Upcoming event · Lagos, Nigeria · May 2027</span>
     <h2 style="margin-top:14px">Nigeria Legal Innovation Conference &amp; Expo</h2>
-    <p class="lead">In May 2027, the Nigerian LegalTech Network brings the legal and technology ecosystems together in Lagos to examine how artificial intelligence and emerging technologies are changing legal service delivery.</p>
-    <p>Transformation takes more than technology. It takes knowledge, collaboration, access, and people willing to build the platforms that connect different parts of the ecosystem. The conference is designed to do exactly that, and to make sure Nigeria shapes the future of legal services rather than watching it happen.</p>
+    <p class="lead">In May 2027, we&#39;re bringing the legal and technology ecosystems together in Lagos to examine how artificial intelligence and emerging technologies are changing legal service delivery.</p>
+    <p>Transformation takes more than technology. It takes knowledge, collaboration, access, and people willing to build the platforms that connect different parts of the ecosystem. We&#39;re designing the conference to do exactly that, so Nigeria shapes the future of legal services rather than watching it happen.</p>
     <dl>
       <dt>When</dt><dd>May 2027. Exact dates to be announced</dd>
       <dt>Where</dt><dd>Lagos, Nigeria</dd>
@@ -797,42 +763,42 @@ const POSTS = {
   "press-vanguard": `
     <img class="hero-img" src="${PRESS_IMG.vanguard}" alt="Vanguard: Nigeria's Legal Innovation Ambition, Nigerian LegalTech Network announces May 2027 conference and expo in Lagos">
     <span class="label" style="color:var(--greenstone)">In the news · Vanguard · Nov 2026</span>
-    <h2 style="margin-top:14px">Nigeria&#39;s Legal Innovation Ambition: Nigerian LegalTech Network announces May 2027 conference and expo in Lagos</h2>
-    <p class="lead">Vanguard reports on NLTN&#39;s plans for the Nigeria Legal Innovation Conference &amp; Expo, scheduled for May 2027 in Lagos.</p>
-    <p>The story sets out a vision that goes beyond technology adoption: strengthening collaboration, expanding professional exposure, and encouraging legal technology solutions that respond to African realities.</p>
-    <p>It also highlights the international recognition of our founder Chioma Wilson-Dike&#39;s work in legal technology, regulatory compliance and AI governance, including her selection as an ILTA 2026 Influential Women in Legal Tech honouree.</p>
-    <dl><dt>Publication</dt><dd>Vanguard</dd><dt>Published</dt><dd>November 2026</dd></dl>
+    <h2 style="margin-top:14px">Vanguard covers our May 2027 Conference &amp; Expo</h2>
+    <p class="lead">Vanguard reported on our plans for the Nigeria Legal Innovation Conference &amp; Expo, which we&#39;re hosting in Lagos in May 2027.</p>
+    <p>Our vision goes beyond technology adoption. We want to strengthen collaboration, expand professional exposure, and encourage legal technology built for African realities.</p>
+    <p>The story also highlights the international recognition of our founder Chioma Wilson-Dike&#39;s work in legal technology, regulatory compliance and AI governance, including her selection as an ILTA 2026 Influential Women in Legal Tech honouree.</p>
+    <dl><dt>Publication</dt><dd>Vanguard</dd><dt>Headline</dt><dd>Nigeria&#39;s Legal Innovation Ambition: Nigerian LegalTech Network announces May 2027 conference and expo in Lagos</dd><dt>Published</dt><dd>November 2026</dd></dl>
     <div class="cta"><p>An important step towards a stronger African voice in the future of law.</p><a class="btn btn-solid" href="https://www.vanguardngr.com/2026/11/nigerias-legal-innovation-ambition-nigerian-legaltech-network-announces-may-2027-conference-and-expo-in-lagos/" target="_blank" rel="noopener">Read the full story on Vanguard <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
     <p class="tags">#NigerianLegalTechNetwork #LegalTech #LegalInnovation #AIGovernance #FutureOfLaw</p>`,
   "press-thisday": `
     <img class="hero-img" src="${PRESS_IMG.thisday}" alt="THISDAY: LegalTech: Nigerian Network Unveils Plans for Major Innovation Confab in Lagos">
     <span class="label" style="color:var(--greenstone)">In the news · THISDAY · 18 Nov 2026</span>
-    <h2 style="margin-top:14px">LegalTech: Nigerian Network Unveils Plans for Major Innovation Confab in Lagos</h2>
-    <p class="lead">NLTN received national newspaper coverage in THISDAY, online and on page 37 of the print edition of Wednesday 18 November 2026.</p>
-    <p>The report covers our plans for the Nigeria Legal Innovation Conference &amp; Expo in Lagos in May 2027, which will bring together lawyers, technology experts, academics, regulators, policymakers and other stakeholders to examine the growing influence of AI and emerging technologies on legal service delivery.</p>
-    <p>The bigger ambition goes beyond a single conference: expanding access to legal technology knowledge, encouraging homegrown innovation, strengthening professional development, and creating opportunities for Nigeria and Africa to contribute to the future of legal services.</p>
-    <dl><dt>Publication</dt><dd>THISDAY</dd><dt>Published</dt><dd>Wednesday 18 November 2026</dd><dt>In print</dt><dd>Page 37</dd><dt>Reporter</dt><dd>Sunday Okobi</dd></dl>
+    <h2 style="margin-top:14px">We&#39;re in THISDAY, online and in print</h2>
+    <p class="lead">Our plans for the Nigeria Legal Innovation Conference &amp; Expo made national news in THISDAY, online and on page 37 of the print edition on Wednesday 18 November 2026.</p>
+    <p>In May 2027, we&#39;ll bring together lawyers, technology experts, academics, regulators, policymakers and other stakeholders in Lagos to examine the growing influence of AI and emerging technologies on legal service delivery.</p>
+    <p>Our ambition goes beyond a single conference: expanding access to legal technology knowledge, encouraging homegrown innovation, strengthening professional development, and creating opportunities for Nigeria and Africa to contribute to the future of legal services.</p>
+    <dl><dt>Publication</dt><dd>THISDAY</dd><dt>Headline</dt><dd>LegalTech: Nigerian Network Unveils Plans for Major Innovation Confab in Lagos</dd><dt>Published</dt><dd>Wednesday 18 November 2026</dd><dt>In print</dt><dd>Page 37</dd><dt>Reporter</dt><dd>Sunday Okobi</dd></dl>
     <figure class="clip"><img src="${PRESS_IMG.thisdayPrint}" alt="The NLTN story as printed on page 37 of THISDAY, 18 November 2026" loading="lazy"><figcaption>As printed on page 37 of THISDAY, Wednesday 18 November 2026</figcaption></figure>
     <div class="cta"><p>The conversation is growing. The network is building.</p><a class="btn btn-solid" href="https://www.thisdaylive.com/2026/11/18/legaltech-nigerian-network-unveils-plans-for-major-innovation-confab-in-lagos/" target="_blank" rel="noopener">Read the full report on THISDAY <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
     <p class="tags">#NigerianLegalTechNetwork #NLTN #THISDAYNewspaper #LegalTech #LegalInnovation #FutureOfLaw</p>`,
   "press-businessreport": `
     <img class="hero-img" src="${PRESS_IMG.business}" alt="Business Report: Nigeria's Legal Innovation Ambition">
     <span class="label" style="color:var(--greenstone)">In the news · Business Report · 16 Nov 2026</span>
-    <h2 style="margin-top:14px">Nigeria&#39;s Legal Innovation Ambition: Nigerian LegalTech Network Announces May 2027 Conference and Expo in Lagos</h2>
-    <p class="lead">As Nigeria&#39;s legal sector navigates artificial intelligence, regulatory compliance and digital transformation, Business Report Nigeria examines the vision of the Nigerian LegalTech Network.</p>
-    <p>The feature looks at NLTN&#39;s ambition to advance legal innovation through collaboration, professional development and responsible technology adoption, and at the upcoming Nigeria Legal Innovation Conference &amp; Expo in Lagos in May 2027.</p>
-    <p>Beyond the conference, it highlights our broader vision: strengthening Nigeria&#39;s legal innovation ecosystem and positioning Africa as a creator of technology-driven solutions that respond to its own legal and regulatory realities.</p>
-    <dl><dt>Publication</dt><dd>Business Report Nigeria</dd><dt>Published</dt><dd>16 November 2026</dd></dl>
+    <h2 style="margin-top:14px">Business Report features our legal innovation ambition</h2>
+    <p class="lead">As Nigeria&#39;s legal sector navigates artificial intelligence, regulatory compliance and digital transformation, Business Report Nigeria took a closer look at our vision.</p>
+    <p>The feature looks at how we&#39;re advancing legal innovation through collaboration, professional development and responsible technology adoption, and at our Nigeria Legal Innovation Conference &amp; Expo in Lagos in May 2027.</p>
+    <p>It also highlights our broader goal: strengthening Nigeria&#39;s legal innovation ecosystem and positioning Africa as a creator of technology-driven solutions that respond to its own legal and regulatory realities.</p>
+    <dl><dt>Publication</dt><dd>Business Report Nigeria</dd><dt>Headline</dt><dd>Nigeria&#39;s Legal Innovation Ambition: Nigerian LegalTech Network Announces May 2027 Conference and Expo in Lagos</dd><dt>Published</dt><dd>16 November 2026</dd></dl>
     <div class="cta"><p>Read the full feature.</p><a class="btn btn-solid" href="https://www.businessreport.com.ng/2026/11/nigerias-legal-innovation-ambition.html" target="_blank" rel="noopener">Read on Business Report <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
     <p class="tags">#NigerianLegalTechNetwork #LegalInnovation #LegalTech #FutureOfLaw #AIGovernance #DigitalTransformation</p>`,
   "press-lovenigeria": `
     <img class="hero-img" src="${PRESS_IMG.love}" alt="Chioma Wilson-Dike, Founder of the Nigerian LegalTech Network">
     <span class="label" style="color:var(--greenstone)">Expert feature · Love Nigeria Media · 18 Nov 2026</span>
-    <h2 style="margin-top:14px">AI Is Changing Nigerian Legal Practice. Who Is Accountable When It Gets It Wrong?</h2>
+    <h2 style="margin-top:14px">Our founder on who is accountable when AI gets it wrong</h2>
     <p class="lead">Imagine a lawyer preparing a case with AI. Research is done faster, documents are drafted in minutes and authorities appear neatly referenced. Then one of those cases turns out not to exist. Who takes responsibility?</p>
     <p>In this expert feature, our founder Chioma Wilson-Dike examines responsible AI governance, professional accountability and technological literacy in Nigerian legal practice. Her central message: technology can support legal professionals, but it cannot replace professional judgement or take responsibility for the decisions lawyers make.</p>
     <p>The piece looks at the risks of fabricated citations, inaccurate opinions and exposed client data. It also looks at how existing rules and guidance can become everyday practice, and how responsibility is shared across the profession, regulators and technology providers. It calls for firm-level AI policies, AI literacy in legal education, and for African lawyers to build legal technology as well as use it.</p>
-    <dl><dt>Author</dt><dd>Chioma Wilson-Dike, Founder, Nigerian LegalTech Network</dd><dt>Publication</dt><dd>Love Nigeria Media</dd><dt>Published</dt><dd>18 November 2026</dd></dl>
+    <dl><dt>Author</dt><dd>Chioma Wilson-Dike, our founder</dd><dt>Publication</dt><dd>Love Nigeria Media</dd><dt>Headline</dt><dd>AI Is Changing Nigerian Legal Practice. Who Is Accountable When It Gets It Wrong?</dd><dt>Published</dt><dd>18 November 2026</dd></dl>
     <div class="cta"><p>Read Chioma Wilson-Dike&#39;s full feature.</p><a class="btn btn-solid" href="https://lovenigeriamedia.com/2026/11/18/ai-is-changing-nigerian-legal-practice-who-is-accountable-when-it-gets-it-wrong/" target="_blank" rel="noopener">Read on Love Nigeria Media <span class="ms" aria-hidden="true">arrow_outward</span></a></div>
     <p class="tags">#ChiomaWilsonDike #NigerianLegalTechNetwork #ResponsibleAI #AIGovernance #LegalTech #FutureOfLaw</p>`,
   "next-gen-lawyer": `
@@ -926,17 +892,12 @@ const POSTS = {
    keywords: hidden search terms (laws, organisations, people, topics the document covers)
    ========================================================= */
 const RESOURCES = [
-  {id:"nlicx-2027", kind:"post", tag:"event", date:"2027-05-01", photo:PRESS_IMG.conference, photoPos:"20% center", title:"Nigeria Legal Innovation Conference & Expo", summary:"Our May 2027 conference in Lagos on AI, emerging technology and the future of legal services in Nigeria.", keywords:"conference, expo, May 2027, Lagos, Nigeria Legal Innovation Conference, legal innovation, AI, emerging technologies, data governance, regulatory compliance, lawyers, regulators, policymakers, academics, Chioma Wilson-Dike"},
-  {id:"next-gen-lawyer", kind:"post", tag:"event", date:"2026-12-04", day:true, photo:"https://i.ibb.co/YnTjV2Q/Whats-App-Image-2026-11-13-at-22-10-52.jpg", title:"The Next Generation Lawyer: AI, Changing Expectations and the Young Lawyer\'s Place in Practice", summary:"Virtual panel with partners from Banwo & Ighodalo, Aluko & Oyebode, G. Elias and Olaniwun Ajayi. Registration open.", keywords:"webinar, panel, virtual, Google Meet, young lawyers, associates, next generation, responsible AI, client service, skills, careers, NBA Young Lawyers Forum, YLF, LegalLiz, Isa Alade, Ajibola Asolo, Michelle Chikezie, Damilola Salawu, Chia Cythia Anyaegbu, Banwo & Ighodalo, Aluko & Oyebode, G. Elias, Olaniwun Ajayi, Luma"},
   {id:"1_o_D76qzSWohug6f-0XiKuE6fnApRhF7", tag:"article", date:"2026-10-19", title:"Contract Automation for Nigerian SMEs", summary:"Why automated drafting tools struggle where customary law shapes commercial relationships.", keywords:"contract automation, CLM, contract lifecycle management, SMEs, small business, customary law, drafting tools, templates, clause libraries, e-signatures, informal trade, land, family businesses"},
-  {id:"legal-geek", kind:"post", tag:"event", date:"2026-10-15", day:true, photo:"https://i.ibb.co/C5mtFHSJ/IMG-3193.jpg", title:"Fireside Chat at Legal Geek: Winning Legal AI Adoption in Emerging Markets", summary:"Our founder on the Disco Stage in London with Aluko & Oyebode and Future Relics.", keywords:"Legal Geek, London, fireside chat, emerging markets, adoption, legal AI, Aluko & Oyebode, Funmilayo Otsemobor, Vaishali Gopal, Future Relics, Chioma Wilson-Dike, Lagos"},
-  {id:"ltic", kind:"post", tag:"event", date:"2026-09-22", photo:LTIC_IMG, title:"Legal Tech Innovation Challenge (LTIC) 2.0", summary:"Our innovation challenge returns, in person in Lagos. Registration is open.", keywords:"LTIC, LITC, hackathon, innovation challenge, Lagos, law students, prizes, registration, competition, low-code, code"},
   {id:"1fEcIsSQm3REu5EQ7oma0R9E20o4VYSDt", tag:"article", date:"2026-09-22", title:"The Risk Behind AI-Generated Trademarks", summary:"Registrability and ownership problems under the Trademarks Act for brands made with generative AI.", keywords:"trademarks, Trademarks Act, AI-generated logos, branding, brand names, Midjourney, ChatGPT, Canva, registrability, ownership, intellectual property, IP"},
   {id:"1nP1RJGhyMJenvdiIP2iQSHYOOBrLaZkE", tag:"article", date:"2026-09-22", title:"How AI Is Rewriting Nigerian IP Law", summary:"Authorship under the Copyright Act 2022, the DABUS precedent and the gap left for AI-generated works.", keywords:"intellectual property, IP, copyright, Copyright Act 2022, authorship, patents, Patents and Designs Act, DABUS, AI-generated works"},
   {id:"1SVYZfyZiKVIAv1VU86lYdE4HgHb8SzWR", tag:"article", date:"2026-09-22", title:"Legal AI Sovereignty and Its Implications for Nigeria", summary:"Why Latham & Watkins built its own AI infrastructure, and what a Nigerian path to sovereignty could look like.", keywords:"sovereignty, data sovereignty, Latham & Watkins, GPU, Nvidia, infrastructure, SaaS, cost, local talent, capital, Big Law"},
   {id:"1OuzNEwKwXekfFGGXcZkWasasLAFpSJnH", tag:"article", date:"2026-09-22", title:"Legal AI and Data Exfiltration", summary:"Why leaks of client data from AI sessions are a real risk, using a 2026 vulnerability disclosure as a case study.", keywords:"data exfiltration, security, cybersecurity, confidentiality, client data, Claude, Anthropic, Claudy Day, Oasis Security, prompt injection, vulnerability, leaks"},
   {id:"13fuLUVG5PQS5z0uujDFI-LcYMTgyMpqa", tag:"report", date:"2026-09-04", title:"How OpenAI, Anthropic and Microsoft Are Reshaping Legal Practice", summary:"What the 2026 launches of dedicated legal AI suites mean for how Nigerian lawyers research, draft and compete.", keywords:"OpenAI, Anthropic, Microsoft, Claude for Legal, Codex, Copilot, legal AI tools, plugins, legal research, drafting, competition, big tech"},
-  {id:"1Gztqt-cZgHedTrNJ4RPCjxHue9K03i2M", tag:"article", date:"2026-09-04", title:"From the Founder's Desk: Why We Founded NLTN", summary:"Chioma Wilson-Dike on the skills gap, the lawyer of the future and building NLTN against the odds.", keywords:"Chioma Wilson-Dike, founder, interview, origin story, skills gap, legal education, lawyer of the future, complacency, Africa, NLTN"},
   {id:"1jh7TpUuWVglXj-g3aPWMokCRqyqzJcBv", tag:"report", date:"2026-09-04", title:"The Price of a Breach: Cyber Security and the Protection of Justice", summary:"Ransom payouts at global firms, and what reputational, regulatory and client fallout means for Nigerian practices.", keywords:"cyber security, cybersecurity, ransomware, data breach, Weil Gotshal, Silent Ransom Group, Luna Moth, extortion, regulatory fines, reputation, clients"},
   {id:"1j76ZooqgIdQ0MOOgG4bIr4IwsppRvC0Y", tag:"report", date:"2026-09-04", title:"Navigating Nigeria's 2026 Regulatory Landscape", summary:"Data protection enforcement, new CBN directives and the RegTech tools lawyers need to advise on them.", keywords:"regulation, regulatory, data protection, NDPA, NDPC, CBN, Central Bank of Nigeria, fintech, compliance, RegTech, GAID, banks"},
   {id:"1X8VPpr1K70huL4b-ehX9Hi4b0NUqxWl4", tag:"report", date:"2026-09-04", title:"The Rising Cost of Legal AI", summary:"How consumption-based pricing is widening the gap between well-resourced firms and most Nigerian practitioners.", keywords:"cost, pricing, subscriptions, consumption-based pricing, vendors, access, affordability, small firms, solo practitioners"},
@@ -960,8 +921,12 @@ const RESOURCES = [
   {id:"1kaD6RDrbhHFrpSI6eg4kmvc5SxaOcwQA", tag:"article", date:"2026-09-04", title:"Legal AI Myths in Nigeria", summary:"Robots replacing judges and tech only for Lagos firms: the common myths, set against the facts.", keywords:"myths, facts, robots, replacing lawyers, judges, Lagos, access to justice, adoption"},
   {id:"1zymKZYeZ6iSqIztJlvHWNakB2mHBCmrt", tag:"article", date:"2026-09-04", title:"AI Skills Every Law Student Needs", summary:"AI literacy, prompting and data fluency, alongside the traditional skills they multiply.", keywords:"law students, legal education, AI literacy, prompt engineering, prompting, data fluency, skills, universities"},
   {id:"1bLjp6k1VNlnaBmvnSsszb77Si7rVNmrn", tag:"article", date:"2026-09-04", title:"Skills That Will Actually Matter for the Next Generation of Nigerian Lawyers", summary:"Separating hype from what helps: new skills as multipliers of core legal ability.", keywords:"skills, young lawyers, careers, technology, judgment, legal education, future of law"},
-  {id:"1R8u09PHasoeU5Ups6y-3FjYJIh21aR4c", tag:"article", date:"2026-09-04", title:"A Wake-Up Call: Ransomware and Big Law", summary:"Over $50 million in ransoms paid by global firms this year, and why Nigerian practices are targets too.", keywords:"ransomware, ransom, WilmerHale, Goodwin, Weil, cyber attacks, cybersecurity, security, Big Law, data breach"},
-  {id:"spotdraft", kind:"post", tag:"event", date:"2026-05-26", photo:"https://i.ibb.co/FL2YCrkQ/1779779819718.jpg", title:"NLTN x SpotDraft: Is Being a Good Lawyer Enough?", summary:"A fireside session with Akshay Verma on what the next generation of in-house lawyers must learn to stay competitive.", keywords:"SpotDraft, Akshay Verma, Chiderah Azodoh, in-house lawyers, in-house counsel, legal operations, legal ops, careers, fireside session, virtual"}
+  {id:"1R8u09PHasoeU5Ups6y-3FjYJIh21aR4c", tag:"article", date:"2026-09-04", title:"A Wake-Up Call: Ransomware and Big Law", summary:"Over $50 million in ransoms paid by global firms this year, and why Nigerian practices are targets too.", keywords:"ransomware, ransom, WilmerHale, Goodwin, Weil, cyber attacks, cybersecurity, security, Big Law, data breach"}
+];
+
+/* Documents opened from elsewhere on the page (e.g. About), not listed as cards */
+const OTHER_DOCS = [
+  {id:"1Gztqt-cZgHedTrNJ4RPCjxHue9K03i2M", tag:"article", date:"2026-09-04", title:"From the Founder's Desk: Why We Founded NLTN", summary:"Chioma Wilson-Dike on the skills gap, the lawyer of the future and building NLTN against the odds.", keywords:"Chioma Wilson-Dike, founder, interview, origin story, skills gap, legal education, lawyer of the future, complacency, Africa, NLTN"}
 ];
 
 /* =========================================================
@@ -971,12 +936,12 @@ const RESOURCES = [
    (e.g. Press, Recognition, Partnership, Industry news).
    ========================================================= */
 const NEWS = [
-  {id:"press-vanguard", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-19", photo:PRESS_IMG.vanguard, photoPos:"top", title:"Vanguard: NLTN Announces May 2027 Conference and Expo in Lagos", summary:"Vanguard covers our plans for the Nigeria Legal Innovation Conference & Expo and the vision behind it.", keywords:"Vanguard, press, in the news, media coverage, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, AI governance"},
-  {id:"press-thisday", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.thisday, photoPos:"top", title:"THISDAY: NLTN Unveils Plans for Major Innovation Conference in Lagos", summary:"National coverage online and in print on page 37 of THISDAY's 18 November edition.", keywords:"THISDAY, This Day, newspaper, print, page 37, press, in the news, media coverage, Sunday Okobi, conference, confab, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, TechRound"},
-  {id:"press-lovenigeria", type:"Press", kind:"post", tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.love, photoPos:"center", title:"AI Is Changing Nigerian Legal Practice. Who Is Accountable When It Gets It Wrong?", summary:"Chioma Wilson-Dike's expert feature for Love Nigeria Media on responsible AI and professional accountability.", keywords:"Love Nigeria Media, press, expert feature, op-ed, Chioma Wilson-Dike, accountability, responsibility, liability, responsible AI, AI governance, hallucinations, fake citations, confidentiality, NDPA, Rules of Professional Conduct, NBA AI guidelines, AI literacy"},
-  {id:"press-businessreport", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-16", day:true, photo:PRESS_IMG.business, photoPos:"top", title:"Business Report: Nigeria's Legal Innovation Ambition", summary:"A feature on NLTN's vision and the May 2027 Nigeria Legal Innovation Conference & Expo in Lagos.", keywords:"Business Report, Business Report Nigeria, press, in the news, media coverage, feature, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, Lexlytic, legal innovation, digital transformation"},
-  {id:"1IIUd325mSl81F0UfkqCNjAGP438bqUt-", type:"Recognition", tag:"news", date:"2026-09-04", title:"Chioma Wilson-Dike Named Among ILTA's Influential Women in Legal Tech", summary:"Our founder is featured in the 2026 ILTA Awards of Excellence publication.", keywords:"ILTA, award, Awards of Excellence, Influential Women in Legal Tech, recognition, Chioma Wilson-Dike, Lexlytic, founder"},
-  {id:"1ZW_oWNG6CKm1pNHw5pmSsZWaI8X1WCUR", type:"Partnership", tag:"news", date:"2026-09-04", title:"NLTN Supports LegalTechTalk as Industry Partner", summary:"Connecting Nigeria and the wider African market to one of the world's leading legal innovation conferences.", keywords:"LegalTechTalk, conference, industry partner, London, international, investors, founders, partnership"},
+  {id:"press-vanguard", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-19", photo:PRESS_IMG.vanguard, photoPos:"top", title:"Vanguard covers our May 2027 Conference & Expo", summary:"Vanguard reported on our plans for the Nigeria Legal Innovation Conference & Expo, and the vision behind it.", keywords:"Vanguard, press, in the news, media coverage, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, AI governance"},
+  {id:"press-thisday", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.thisday, photoPos:"top", title:"We're in THISDAY, online and in print", summary:"Our plans for a major innovation conference in Lagos made national news, including page 37 of THISDAY's 18 November edition.", keywords:"THISDAY, This Day, newspaper, print, page 37, press, in the news, media coverage, Sunday Okobi, conference, confab, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, TechRound"},
+  {id:"press-lovenigeria", type:"Press", kind:"post", tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.love, photoPos:"center", title:"Our founder on who is accountable when AI gets it wrong", summary:"Chioma Wilson-Dike's expert feature for Love Nigeria Media on responsible AI and professional accountability.", keywords:"Love Nigeria Media, press, expert feature, op-ed, Chioma Wilson-Dike, accountability, responsibility, liability, responsible AI, AI governance, hallucinations, fake citations, confidentiality, NDPA, Rules of Professional Conduct, NBA AI guidelines, AI literacy"},
+  {id:"press-businessreport", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-16", day:true, photo:PRESS_IMG.business, photoPos:"top", title:"Business Report features our legal innovation ambition", summary:"A feature on our vision and our May 2027 Nigeria Legal Innovation Conference & Expo in Lagos.", keywords:"Business Report, Business Report Nigeria, press, in the news, media coverage, feature, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, Lexlytic, legal innovation, digital transformation"},
+  {id:"1IIUd325mSl81F0UfkqCNjAGP438bqUt-", type:"Recognition", tag:"news", date:"2026-09-04", title:"Our founder is one of ILTA's 2026 Influential Women in Legal Tech", summary:"Chioma Wilson-Dike is featured in the 2026 ILTA Awards of Excellence publication.", keywords:"ILTA, award, Awards of Excellence, Influential Women in Legal Tech, recognition, Chioma Wilson-Dike, Lexlytic, founder"},
+  {id:"1ZW_oWNG6CKm1pNHw5pmSsZWaI8X1WCUR", type:"Partnership", tag:"news", date:"2026-09-04", title:"We're an Industry Partner of LegalTechTalk", summary:"We're connecting Nigeria and the wider African market to one of the world's leading legal innovation conferences.", keywords:"LegalTechTalk, conference, industry partner, London, international, investors, founders, partnership"},
   {id:"16vJas5bn20xiHkvbXAWy7GXqtEKBuFV_", type:"Industry news", tag:"news", date:"2026-09-04", title:"Top Legal Tech News from Nigeria and Africa", summary:"Including the Supreme Court's new case management system with mandatory e-filing.", keywords:"news, roundup, Supreme Court, Nigerian Case Management System, NCMS, e-filing, judiciary, Africa, regulatory reforms"},
   {id:"14PA1H6H6dEl2PlmTBM3dywbNzrJynOWa", type:"Industry news", tag:"news", date:"2026-09-04", title:"Are We Ready for AI in the Courtroom?", summary:"A free UNESCO and University of Oxford course on AI, justice and the rule of law.", keywords:"courts, courtroom, judges, judiciary, UNESCO, University of Oxford, Saïd Business School, free course, training, rule of law, human rights"}
 ];
@@ -1162,8 +1127,7 @@ const TAGS = [
   {key:"all", label:"All"},
   {key:"report", label:"Reports"},
   {key:"article", label:"Articles"},
-  {key:"guide", label:"Guides"},
-  {key:"event", label:"Events"}
+  {key:"guide", label:"Guides"}
 ];
 const TAG_NAME = {report:"Report", article:"Article", guide:"Guide", event:"Event", news:"News"};
 const PAGE = 9;
@@ -1230,8 +1194,6 @@ const soonCard = `<div class="ev-soon"><div class="sq" aria-hidden="true"></div>
 const upcoming = EVENTS.filter(e=>e.status==="upcoming"), pastEv = EVENTS.filter(e=>e.status==="past");
 document.getElementById("upcoming").innerHTML = upcoming.map(eventCard).join("") + (upcoming.length % 3 !== 0 || !upcoming.length ? soonCard : "");
 document.getElementById("past").innerHTML = pastEv.map(eventCard).join("");
-document.getElementById("upCount").textContent = `${upcoming.length} upcoming`;
-document.getElementById("pastCount").textContent = `${pastEv.length} past`;
 const REGISTER = {};
 EVENTS.forEach(e=>{ if(e.register) REGISTER[e.id+"-register"] = {title:"Register: "+e.title, src:e.register}; });
 
@@ -1245,7 +1207,6 @@ function cardHTML(r, i, label){
   return `<article class="card" data-tag="${r.tag}" data-id="${r.id}">
     <div class="cover t-${r.tag}${r.photo ? " has-photo" : ""}"${isDoc ? ` data-doc="${r.id}"` : ""}>
       ${r.photo ? `<img class="photo" src="${r.photo}" alt="" loading="lazy" style="object-position:${r.photoPos||"center"}">` : coverSVG(r)}
-      ${r.masthead ? "" : `<div class="c-top"><span>NLTN / ${label}</span><span>No. ${no}</span></div>`}
       <button class="shield" type="button" data-open="${r.id}" aria-label="Open ${esc(r.title)}"><span>Open <span class="ms" aria-hidden="true">open_in_full</span></span></button>
     </div>
     <button class="card-text" type="button" data-open="${r.id}">
@@ -1267,8 +1228,8 @@ function mountThumb(cover){
   const f = document.createElement("iframe");
   f.title = "Document preview"; f.tabIndex = -1; f.src = preview(cover.dataset.doc);
   f.addEventListener("load",()=>{ f.classList.add("loaded"); cover.classList.add("showing"); l.remove(); });
-  cover.insertBefore(l, cover.querySelector(".c-top"));
-  cover.insertBefore(f, cover.querySelector(".c-top"));
+  cover.insertBefore(l, cover.querySelector(".shield"));
+  cover.insertBefore(f, cover.querySelector(".shield"));
 }
 const thumbIO = "IntersectionObserver" in window ? new IntersectionObserver(entries=>{
   entries.forEach(e=>{ if(e.isIntersecting){ mountThumb(e.target); thumbIO.unobserve(e.target); } });
@@ -1453,13 +1414,13 @@ function addLink(key, hash){ HASH_OF[key] = hash; KEY_OF[hash] = key; }
 Object.keys(POLICIES).forEach(k=>addLink(k,k));
 Object.keys(POSTS).forEach(k=>addLink(k,k));
 Object.keys(REGISTER).forEach(k=>addLink(k,k));
-RESOURCES.concat(NEWS).forEach(r=>{ if(!HASH_OF[r.id]) addLink(r.id, slugify(r.title)); });
+RESOURCES.concat(NEWS, OTHER_DOCS).forEach(r=>{ if(!HASH_OF[r.id]) addLink(r.id, slugify(r.title)); });
 const currentHash = () => decodeURIComponent(location.hash.slice(1));
 let pushed = 0;          // viewer entries added to the browser history
 let openKey = null;
 
 function openItem(key, opts={}){
-  const r = RESOURCES.find(x=>x.id===key) || NEWS.find(x=>x.id===key);
+  const r = RESOURCES.find(x=>x.id===key) || NEWS.find(x=>x.id===key) || OTHER_DOCS.find(x=>x.id===key);
   let tag, title, html, srcdoc = null;
   if(POSTS[key]){
     const ev = EVENTS.find(e=>e.id===key);
