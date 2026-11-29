@@ -14,6 +14,7 @@ The whole site is **one file, `index.html`**. Its styles, scripts, content, poli
   - [Add a resource](#add-a-resource)
   - [Search](#search)
   - [Add an event](#add-an-event)
+  - [Add press coverage](#add-press-coverage)
   - [Change the homepage report preview](#change-the-homepage-report-preview)
   - [Partner logos](#partner-organisations)
   - [Policies](#policies)
@@ -32,6 +33,7 @@ The whole site is **one file, `index.html`**. Its styles, scripts, content, poli
 |---|---|
 | **Hero** | Tagline, intro and a live preview of the latest report |
 | **Partner organisations** | Partner logos |
+| **As featured in** | Publications that have covered NLTN, each opening its write-up |
 | **About us** | 01 From the Founder's Desk · 02 Our mission · 03 The Five Ps · 04 Recognition and milestones |
 | **Events** | Upcoming and past events as cards, each opening a full write-up |
 | **Resources** | Reports, articles, guides, events and news with live previews, search, filters and "Show more" |
@@ -134,6 +136,17 @@ To list the event under Resources as well, add a line to `RESOURCES` with `kind:
 
 When fewer than three upcoming events are listed, a "More events coming soon" card fills the space automatically.
 
+### Add press coverage
+
+News sites can't be shown inside the site's viewer, because they block it. So each press item gets an on-site write-up with a button linking to the full story, which opens in a new tab.
+
+1. **Image:** add a compressed image (masthead and headline work well) to `const PRESS_IMG`, as a `data:image/webp;base64,…` string so the site stays a single file. A screenshot cropped to about 720 × 450 at WebP quality ~70 is usually 10–30 KB.
+2. **Write-up:** add an entry to `const POSTS`. Copy an existing one, such as `"press-vanguard"`, and edit the text, details and link.
+3. **Resource card:** add a line to `RESOURCES` with `kind:"post"`, `tag:"news"` (or `"article"` for a piece written by NLTN), `photo:PRESS_IMG.yourImage` and `photoPos:"top"`. Add `masthead:true` if the image shows the publication's masthead, so the card's labels don't cover it.
+4. **"As featured in" row:** add a button to `featured-row` with `data-open` set to the item's `id`.
+
+Current coverage: Vanguard, THISDAY (online and print, page 37), Business Report and Love Nigeria Media, all November 2026.
+
 ### Change the homepage report preview
 
 Search for `const HERO_DOC` and replace the ID with the Drive file ID of the report you want to feature. That file must also be in `RESOURCES`. Update the caption under the preview (search for `hero-caption`).
@@ -170,6 +183,8 @@ Everything that opens in the viewer has its own address. Opening the link lands 
 | `/#ltic` | LTIC 2.0 write-up |
 | `/#ltic-register` | LTIC 2.0 registration form |
 | `/#next-gen-lawyer` · `/#next-gen-lawyer-register` | The Next Generation Lawyer write-up and its Luma registration |
+| `/#nlicx-2027` | Nigeria Legal Innovation Conference & Expo (May 2027) |
+| `/#press-vanguard` · `/#press-thisday` · `/#press-businessreport` · `/#press-lovenigeria` | Press coverage write-ups |
 | `/#legal-geek` · `/#spotdraft` | Past event recaps |
 | `/#contract-automation-for-nigerian-smes` | Any resource: its title in lowercase, with hyphens |
 | `/#resources?q=ransomware` | The Resources section with that search filled in |
