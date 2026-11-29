@@ -303,6 +303,7 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
 .card .cs{display:block;margin:0;color:var(--ink-2);font-size:15.5px;max-width:48ch}
 .more{display:flex;justify-content:center;margin-top:64px}
 .more[hidden]{display:none}
+.section-ruled{border-top:1px solid var(--line)}
 
 /* Join + footer */
 .join{padding:128px 0 0}
@@ -427,6 +428,7 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
     <nav class="nav-links" id="navLinks" aria-label="Main">
       <a href="#about">About us</a>
       <a href="#events">Events</a>
+      <a href="#news">News</a>
       <a href="#resources">Resources</a>
       <a href="#partners">Partners</a>
       <a href="#join" class="btn">Join the network</a>
@@ -570,16 +572,6 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
         <div class="sub-index"><span class="label">04</span><span class="label">Recognition and milestones</span></div>
         <ul class="rec">
           <li>
-            <span class="label">Nov 2026</span>
-            <div><h4>Nigeria Legal Innovation Conference &amp; Expo announced</h4><p>Our May 2027 conference in Lagos, covered nationally by Vanguard, THISDAY (including page 37 of the print edition) and Business Report.</p></div>
-            <button class="link" type="button" data-open="nlicx-2027">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
-          </li>
-          <li>
-            <span class="label">Nov 2026</span>
-            <div><h4>Expert feature in Love Nigeria Media</h4><p>Chioma Wilson-Dike on who is accountable when AI gets it wrong in Nigerian legal practice.</p></div>
-            <button class="link" type="button" data-open="press-lovenigeria">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
-          </li>
-          <li>
             <span class="label">Oct 2026</span>
             <div><h4>Fireside chat at Legal Geek, London</h4><p>Our founder led a session on what winning legal AI adoption in emerging markets takes.</p></div>
             <button class="link" type="button" data-open="legal-geek">Read more <span class="ms" aria-hidden="true">arrow_forward</span></button>
@@ -625,8 +617,23 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
     </div>
   </section>
 
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="label">News</span>
+          <h2>In the news</h2>
+        </div>
+        <p>Press coverage, recognition and announcements from across the network.</p>
+      </div>
+      <div class="grid" id="newsGrid"></div>
+      <div class="more"><button class="btn" type="button" id="newsMore">Show more</button></div>
+    </div>
+  </section>
+
   <!-- Resources -->
-  <section class="section" id="resources">
+  <section class="section section-ruled" id="resources">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -673,6 +680,7 @@ mark.hl{background:none;color:inherit;text-decoration:underline;text-decoration-
         <nav aria-label="Footer">
           <a href="#about">About us</a>
           <a href="#events">Events</a>
+          <a href="#news">News</a>
           <a href="#resources">Resources</a>
           <a href="#partners">Partners</a>
         </nav>
@@ -919,10 +927,6 @@ const POSTS = {
    ========================================================= */
 const RESOURCES = [
   {id:"nlicx-2027", kind:"post", tag:"event", date:"2027-05-01", photo:PRESS_IMG.conference, photoPos:"20% center", title:"Nigeria Legal Innovation Conference & Expo", summary:"Our May 2027 conference in Lagos on AI, emerging technology and the future of legal services in Nigeria.", keywords:"conference, expo, May 2027, Lagos, Nigeria Legal Innovation Conference, legal innovation, AI, emerging technologies, data governance, regulatory compliance, lawyers, regulators, policymakers, academics, Chioma Wilson-Dike"},
-  {id:"press-vanguard", kind:"post", masthead:true, tag:"news", date:"2026-11-19", photo:PRESS_IMG.vanguard, photoPos:"top", title:"Vanguard: NLTN Announces May 2027 Conference and Expo in Lagos", summary:"Vanguard covers our plans for the Nigeria Legal Innovation Conference & Expo and the vision behind it.", keywords:"Vanguard, press, in the news, media coverage, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, AI governance"},
-  {id:"press-thisday", kind:"post", masthead:true, tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.thisday, photoPos:"top", title:"THISDAY: NLTN Unveils Plans for Major Innovation Conference in Lagos", summary:"National coverage online and in print on page 37 of THISDAY's 18 November edition.", keywords:"THISDAY, This Day, newspaper, print, page 37, press, in the news, media coverage, Sunday Okobi, conference, confab, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, TechRound"},
-  {id:"press-lovenigeria", kind:"post", tag:"article", date:"2026-11-18", day:true, photo:PRESS_IMG.love, photoPos:"center", title:"AI Is Changing Nigerian Legal Practice. Who Is Accountable When It Gets It Wrong?", summary:"Chioma Wilson-Dike's expert feature for Love Nigeria Media on responsible AI and professional accountability.", keywords:"Love Nigeria Media, press, expert feature, op-ed, Chioma Wilson-Dike, accountability, responsibility, liability, responsible AI, AI governance, hallucinations, fake citations, confidentiality, NDPA, Rules of Professional Conduct, NBA AI guidelines, AI literacy"},
-  {id:"press-businessreport", kind:"post", masthead:true, tag:"news", date:"2026-11-16", day:true, photo:PRESS_IMG.business, photoPos:"top", title:"Business Report: Nigeria's Legal Innovation Ambition", summary:"A feature on NLTN's vision and the May 2027 Nigeria Legal Innovation Conference & Expo in Lagos.", keywords:"Business Report, Business Report Nigeria, press, in the news, media coverage, feature, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, Lexlytic, legal innovation, digital transformation"},
   {id:"next-gen-lawyer", kind:"post", tag:"event", date:"2026-12-04", day:true, photo:"https://i.ibb.co/YnTjV2Q/Whats-App-Image-2026-11-13-at-22-10-52.jpg", title:"The Next Generation Lawyer: AI, Changing Expectations and the Young Lawyer\'s Place in Practice", summary:"Virtual panel with partners from Banwo & Ighodalo, Aluko & Oyebode, G. Elias and Olaniwun Ajayi. Registration open.", keywords:"webinar, panel, virtual, Google Meet, young lawyers, associates, next generation, responsible AI, client service, skills, careers, NBA Young Lawyers Forum, YLF, LegalLiz, Isa Alade, Ajibola Asolo, Michelle Chikezie, Damilola Salawu, Chia Cythia Anyaegbu, Banwo & Ighodalo, Aluko & Oyebode, G. Elias, Olaniwun Ajayi, Luma"},
   {id:"1_o_D76qzSWohug6f-0XiKuE6fnApRhF7", tag:"article", date:"2026-10-19", title:"Contract Automation for Nigerian SMEs", summary:"Why automated drafting tools struggle where customary law shapes commercial relationships.", keywords:"contract automation, CLM, contract lifecycle management, SMEs, small business, customary law, drafting tools, templates, clause libraries, e-signatures, informal trade, land, family businesses"},
   {id:"legal-geek", kind:"post", tag:"event", date:"2026-10-15", day:true, photo:"https://i.ibb.co/C5mtFHSJ/IMG-3193.jpg", title:"Fireside Chat at Legal Geek: Winning Legal AI Adoption in Emerging Markets", summary:"Our founder on the Disco Stage in London with Aluko & Oyebode and Future Relics.", keywords:"Legal Geek, London, fireside chat, emerging markets, adoption, legal AI, Aluko & Oyebode, Funmilayo Otsemobor, Vaishali Gopal, Future Relics, Chioma Wilson-Dike, Lagos"},
@@ -945,10 +949,6 @@ const RESOURCES = [
   {id:"11t_xWjUMDPR5hYwnzL2FusEuXA-y5lgu", tag:"guide", date:"2026-09-04", title:"Should You Tell Your Client You Used AI?", summary:"A practical decision process under the RPC 2023, the NBA-SLP Guidelines on AI and the NDPA 2023.", keywords:"disclosure, client consent, transparency, RPC 2023, NBA-SLP Guidelines on AI, confidentiality, Rule 19, NDPA, engagement letters"},
   {id:"1hrZukqA3NxMDj25ztDCDth53PrPadic1", tag:"guide", date:"2026-09-04", title:"Legal Tech Careers: Roles You've Never Heard Of", summary:"Five emerging roles, from legal technologist to knowledge manager, reshaping the profession.", keywords:"careers, jobs, legal technologist, legal operations, legal ops, knowledge manager, knowledge management, legal engineer, roles"},
   {id:"1G6j-GnZA4V2zP-hRZ11Pr6pwQTns9bd7", tag:"guide", date:"2026-09-04", title:"Thursday Tips: 5 Signs Your Firm Should Adopt Legal Tech", summary:"Missed deadlines, physical files and the other signs a manual system has stopped working.", keywords:"Thursday Tips, law firm, adoption, missed deadlines, physical files, case management, practice management, digitisation"},
-  {id:"1IIUd325mSl81F0UfkqCNjAGP438bqUt-", tag:"news", date:"2026-09-04", title:"Chioma Wilson-Dike Named Among ILTA's Influential Women in Legal Tech", summary:"Our founder is featured in the 2026 ILTA Awards of Excellence publication.", keywords:"ILTA, award, Awards of Excellence, Influential Women in Legal Tech, recognition, Chioma Wilson-Dike, Lexlytic, founder"},
-  {id:"1ZW_oWNG6CKm1pNHw5pmSsZWaI8X1WCUR", tag:"news", date:"2026-09-04", title:"NLTN Supports LegalTechTalk as Industry Partner", summary:"Connecting Nigeria and the wider African market to one of the world's leading legal innovation conferences.", keywords:"LegalTechTalk, conference, industry partner, London, international, investors, founders, partnership"},
-  {id:"16vJas5bn20xiHkvbXAWy7GXqtEKBuFV_", tag:"news", date:"2026-09-04", title:"Top Legal Tech News from Nigeria and Africa", summary:"Including the Supreme Court's new case management system with mandatory e-filing.", keywords:"news, roundup, Supreme Court, Nigerian Case Management System, NCMS, e-filing, judiciary, Africa, regulatory reforms"},
-  {id:"14PA1H6H6dEl2PlmTBM3dywbNzrJynOWa", tag:"news", date:"2026-09-04", title:"Are We Ready for AI in the Courtroom?", summary:"A free UNESCO and University of Oxford course on AI, justice and the rule of law.", keywords:"courts, courtroom, judges, judiciary, UNESCO, University of Oxford, Saïd Business School, free course, training, rule of law, human rights"},
   {id:"1iPeSpTYz-Ky1OS6gQM99Ogvh46FOfXmL", tag:"article", date:"2026-09-04", title:"Is the Evidence Act Ready for AI-Generated Evidence?", summary:"Section 84 assumes a human feeding data into a computer. Deepfakes and LLM outputs don't fit that model.", keywords:"evidence, Evidence Act 2011, Section 84, electronic evidence, deepfakes, admissibility, authentication, litigation, LLM outputs"},
   {id:"1N-FdH4qG7rec4Ueu4Lu1759KJFJp1F1-", tag:"article", date:"2026-09-04", title:"Can AI Be a Sole Arbitrator in Nigeria?", summary:"The statutory barriers to an AI system issuing binding awards that survive judicial oversight.", keywords:"arbitration, ADR, alternative dispute resolution, arbitrator, Arbitration and Mediation Act, arbitral awards, enforcement, courts"},
   {id:"1MtknNkwRetudvVdaFPKb_HbUab4zXp7m", tag:"article", date:"2026-09-04", title:"Will AI Change What Junior Lawyers Actually Do?", summary:"If machines take on first-year work, how do young lawyers build judgment?", keywords:"junior lawyers, associates, trainees, training, careers, Anthropic, ABA, judgment, delegation, law firms"},
@@ -962,6 +962,23 @@ const RESOURCES = [
   {id:"1bLjp6k1VNlnaBmvnSsszb77Si7rVNmrn", tag:"article", date:"2026-09-04", title:"Skills That Will Actually Matter for the Next Generation of Nigerian Lawyers", summary:"Separating hype from what helps: new skills as multipliers of core legal ability.", keywords:"skills, young lawyers, careers, technology, judgment, legal education, future of law"},
   {id:"1R8u09PHasoeU5Ups6y-3FjYJIh21aR4c", tag:"article", date:"2026-09-04", title:"A Wake-Up Call: Ransomware and Big Law", summary:"Over $50 million in ransoms paid by global firms this year, and why Nigerian practices are targets too.", keywords:"ransomware, ransom, WilmerHale, Goodwin, Weil, cyber attacks, cybersecurity, security, Big Law, data breach"},
   {id:"spotdraft", kind:"post", tag:"event", date:"2026-05-26", photo:"https://i.ibb.co/FL2YCrkQ/1779779819718.jpg", title:"NLTN x SpotDraft: Is Being a Good Lawyer Enough?", summary:"A fireside session with Akshay Verma on what the next generation of in-house lawyers must learn to stay competitive.", keywords:"SpotDraft, Akshay Verma, Chiderah Azodoh, in-house lawyers, in-house counsel, legal operations, legal ops, careers, fireside session, virtual"}
+];
+
+/* =========================================================
+   NEWS
+   Press coverage, recognition, partnerships and industry news, shown in the
+   News section. Same fields as RESOURCES, plus type: the label on the card
+   (e.g. Press, Recognition, Partnership, Industry news).
+   ========================================================= */
+const NEWS = [
+  {id:"press-vanguard", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-19", photo:PRESS_IMG.vanguard, photoPos:"top", title:"Vanguard: NLTN Announces May 2027 Conference and Expo in Lagos", summary:"Vanguard covers our plans for the Nigeria Legal Innovation Conference & Expo and the vision behind it.", keywords:"Vanguard, press, in the news, media coverage, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, AI governance"},
+  {id:"press-thisday", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.thisday, photoPos:"top", title:"THISDAY: NLTN Unveils Plans for Major Innovation Conference in Lagos", summary:"National coverage online and in print on page 37 of THISDAY's 18 November edition.", keywords:"THISDAY, This Day, newspaper, print, page 37, press, in the news, media coverage, Sunday Okobi, conference, confab, expo, May 2027, Lagos, Chioma Wilson-Dike, ILTA, TechRound"},
+  {id:"press-lovenigeria", type:"Press", kind:"post", tag:"news", date:"2026-11-18", day:true, photo:PRESS_IMG.love, photoPos:"center", title:"AI Is Changing Nigerian Legal Practice. Who Is Accountable When It Gets It Wrong?", summary:"Chioma Wilson-Dike's expert feature for Love Nigeria Media on responsible AI and professional accountability.", keywords:"Love Nigeria Media, press, expert feature, op-ed, Chioma Wilson-Dike, accountability, responsibility, liability, responsible AI, AI governance, hallucinations, fake citations, confidentiality, NDPA, Rules of Professional Conduct, NBA AI guidelines, AI literacy"},
+  {id:"press-businessreport", type:"Press", kind:"post", masthead:true, tag:"news", date:"2026-11-16", day:true, photo:PRESS_IMG.business, photoPos:"top", title:"Business Report: Nigeria's Legal Innovation Ambition", summary:"A feature on NLTN's vision and the May 2027 Nigeria Legal Innovation Conference & Expo in Lagos.", keywords:"Business Report, Business Report Nigeria, press, in the news, media coverage, feature, conference, expo, May 2027, Lagos, Chioma Wilson-Dike, Lexlytic, legal innovation, digital transformation"},
+  {id:"1IIUd325mSl81F0UfkqCNjAGP438bqUt-", type:"Recognition", tag:"news", date:"2026-09-04", title:"Chioma Wilson-Dike Named Among ILTA's Influential Women in Legal Tech", summary:"Our founder is featured in the 2026 ILTA Awards of Excellence publication.", keywords:"ILTA, award, Awards of Excellence, Influential Women in Legal Tech, recognition, Chioma Wilson-Dike, Lexlytic, founder"},
+  {id:"1ZW_oWNG6CKm1pNHw5pmSsZWaI8X1WCUR", type:"Partnership", tag:"news", date:"2026-09-04", title:"NLTN Supports LegalTechTalk as Industry Partner", summary:"Connecting Nigeria and the wider African market to one of the world's leading legal innovation conferences.", keywords:"LegalTechTalk, conference, industry partner, London, international, investors, founders, partnership"},
+  {id:"16vJas5bn20xiHkvbXAWy7GXqtEKBuFV_", type:"Industry news", tag:"news", date:"2026-09-04", title:"Top Legal Tech News from Nigeria and Africa", summary:"Including the Supreme Court's new case management system with mandatory e-filing.", keywords:"news, roundup, Supreme Court, Nigerian Case Management System, NCMS, e-filing, judiciary, Africa, regulatory reforms"},
+  {id:"14PA1H6H6dEl2PlmTBM3dywbNzrJynOWa", type:"Industry news", tag:"news", date:"2026-09-04", title:"Are We Ready for AI in the Courtroom?", summary:"A free UNESCO and University of Oxford course on AI, justice and the rule of law.", keywords:"courts, courtroom, judges, judiciary, UNESCO, University of Oxford, Saïd Business School, free course, training, rule of law, human rights"}
 ];
 
 /* =========================================================
@@ -1146,8 +1163,7 @@ const TAGS = [
   {key:"report", label:"Reports"},
   {key:"article", label:"Articles"},
   {key:"guide", label:"Guides"},
-  {key:"event", label:"Events"},
-  {key:"news", label:"News"}
+  {key:"event", label:"Events"}
 ];
 const TAG_NAME = {report:"Report", article:"Article", guide:"Guide", event:"Event", news:"News"};
 const PAGE = 9;
@@ -1223,23 +1239,24 @@ EVENTS.forEach(e=>{ if(e.register) REGISTER[e.id+"-register"] = {title:"Register
    Resources
    ========================================================= */
 const grid = document.getElementById("grid");
-RESOURCES.sort((a,b)=> b.date.localeCompare(a.date));
-grid.innerHTML = RESOURCES.map((r,i)=>{
+function cardHTML(r, i, label){
   const no = String(i+1).padStart(2,"0");
   const isDoc = !r.photo;
   return `<article class="card" data-tag="${r.tag}" data-id="${r.id}">
     <div class="cover t-${r.tag}${r.photo ? " has-photo" : ""}"${isDoc ? ` data-doc="${r.id}"` : ""}>
       ${r.photo ? `<img class="photo" src="${r.photo}" alt="" loading="lazy" style="object-position:${r.photoPos||"center"}">` : coverSVG(r)}
-      ${r.masthead ? "" : `<div class="c-top"><span>NLTN / ${TAG_NAME[r.tag]}</span><span>No. ${no}</span></div>`}
+      ${r.masthead ? "" : `<div class="c-top"><span>NLTN / ${label}</span><span>No. ${no}</span></div>`}
       <button class="shield" type="button" data-open="${r.id}" aria-label="Open ${esc(r.title)}"><span>Open <span class="ms" aria-hidden="true">open_in_full</span></span></button>
     </div>
     <button class="card-text" type="button" data-open="${r.id}">
-      <span class="meta"><span class="tag">${TAG_NAME[r.tag]}</span><span class="sep"></span><time datetime="${r.date}">${fmtDate(r)}</time></span>
+      <span class="meta"><span class="tag">${label}</span><span class="sep"></span><time datetime="${r.date}">${fmtDate(r)}</time></span>
       <span class="ct">${esc(r.title)}</span>
       <span class="cs">${esc(r.summary)}</span>
     </button>
   </article>`;
-}).join("");
+}
+RESOURCES.sort((a,b)=> b.date.localeCompare(a.date));
+grid.innerHTML = RESOURCES.map((r,i)=>cardHTML(r, i, TAG_NAME[r.tag])).join("");
 
 /* Live previews on cards: created exactly like the homepage report preview,
    which loads the Drive /preview page straight into an iframe. Each card's preview
@@ -1257,7 +1274,7 @@ const thumbIO = "IntersectionObserver" in window ? new IntersectionObserver(entr
   entries.forEach(e=>{ if(e.isIntersecting){ mountThumb(e.target); thumbIO.unobserve(e.target); } });
 },{rootMargin:"400px"}) : null;
 function observeThumbs(){
-  grid.querySelectorAll(".card:not([hidden]) .cover[data-doc]").forEach(c=>{
+  document.querySelectorAll(".card:not([hidden]) .cover[data-doc]").forEach(c=>{
     if(thumbIO) thumbIO.observe(c); else mountThumb(c);
   });
 }
@@ -1387,6 +1404,21 @@ function searchFromHash(){
 }
 render(false);
 
+/* News section: newest first, six at a time */
+const newsGrid = document.getElementById("newsGrid"), newsMore = document.getElementById("newsMore");
+const NEWS_PAGE = 6; let newsLimit = NEWS_PAGE;
+NEWS.sort((a,b)=> b.date.localeCompare(a.date));
+newsGrid.innerHTML = NEWS.map((r,i)=>cardHTML(r, i, r.type || "News")).join("");
+function renderNews(animate){
+  const cards = [...newsGrid.querySelectorAll(".card")];
+  cards.forEach((c,i)=>{ const was = c.hidden; c.hidden = i >= newsLimit; c.classList.remove("in"); if(animate && was && !c.hidden){ void c.offsetWidth; c.classList.add("in"); } });
+  newsMore.parentElement.hidden = cards.length <= newsLimit;
+  newsMore.textContent = `Show more (${cards.length - Math.min(newsLimit, cards.length)})`;
+  observeThumbs();
+}
+newsMore.addEventListener("click",()=>{ newsLimit += NEWS_PAGE; renderNews(true); });
+renderNews(false);
+
 /* =========================================================
    Hero preview (live only once previews are allowed)
    ========================================================= */
@@ -1421,20 +1453,20 @@ function addLink(key, hash){ HASH_OF[key] = hash; KEY_OF[hash] = key; }
 Object.keys(POLICIES).forEach(k=>addLink(k,k));
 Object.keys(POSTS).forEach(k=>addLink(k,k));
 Object.keys(REGISTER).forEach(k=>addLink(k,k));
-RESOURCES.forEach(r=>{ if(!HASH_OF[r.id]) addLink(r.id, slugify(r.title)); });
+RESOURCES.concat(NEWS).forEach(r=>{ if(!HASH_OF[r.id]) addLink(r.id, slugify(r.title)); });
 const currentHash = () => decodeURIComponent(location.hash.slice(1));
 let pushed = 0;          // viewer entries added to the browser history
 let openKey = null;
 
 function openItem(key, opts={}){
-  const r = RESOURCES.find(x=>x.id===key);
+  const r = RESOURCES.find(x=>x.id===key) || NEWS.find(x=>x.id===key);
   let tag, title, html, srcdoc = null;
   if(POSTS[key]){
     const ev = EVENTS.find(e=>e.id===key);
-    tag = "Event"; title = ev ? ev.title : (r ? r.title : "");
+    tag = ev ? "Event" : (r ? (r.type || TAG_NAME[r.tag]) : "Event"); title = ev ? ev.title : (r ? r.title : "");
     html = `<div class="post"><div class="post-inner">${POSTS[key]}</div></div>`;
   } else if(r){
-    tag = TAG_NAME[r.tag]; title = r.title;
+    tag = r.type || TAG_NAME[r.tag]; title = r.title;
     html = `<span class="loading">Loading document</span><iframe src="${preview(r.id)}" title="${esc(r.title)}" allow="autoplay"></iframe>`;
   } else if(REGISTER[key]){
     tag = "Registration"; title = REGISTER[key].title;

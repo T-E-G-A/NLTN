@@ -14,7 +14,7 @@ The whole site is **one file, `index.html`**. Its styles, scripts, content, poli
   - [Add a resource](#add-a-resource)
   - [Search](#search)
   - [Add an event](#add-an-event)
-  - [Add press coverage](#add-press-coverage)
+  - [Add news and press coverage](#add-news-and-press-coverage)
   - [Change the homepage report preview](#change-the-homepage-report-preview)
   - [Partner logos](#partner-organisations)
   - [Policies](#policies)
@@ -36,7 +36,8 @@ The whole site is **one file, `index.html`**. Its styles, scripts, content, poli
 | **As featured in** | Publications that have covered NLTN, each opening its write-up |
 | **About us** | 01 From the Founder's Desk · 02 Our mission · 03 The Five Ps · 04 Recognition and milestones |
 | **Events** | Upcoming and past events as cards, each opening a full write-up |
-| **Resources** | Reports, articles, guides, events and news with live previews, search, filters and "Show more" |
+| **News** | Press coverage, recognition, partnerships and industry news as cards, newest first, six at a time with "Show more" |
+| **Resources** | Reports, articles, guides and events with live previews, search, filters and "Show more" |
 | **Footer** | LinkedIn, Instagram, email, Privacy policy, Terms of use, Cookie policy, Cookie settings |
 
 Everything that opens in the pop-up viewer stays on the site. That covers documents, event write-ups, the registration form and the policies. Only LinkedIn and Instagram open in a new tab, because those sites refuse to be shown inside another page.
@@ -81,7 +82,7 @@ Search for `const RESOURCES`.
 | Field | Notes |
 |---|---|
 | `id` | The Drive file ID |
-| `tag` | `report`, `article`, `guide`, `event` or `news`. This sets the filter it appears under |
+| `tag` | `report`, `article`, `guide` or `event`. This sets the filter it appears under. News goes in `NEWS` instead (see below) |
 | `date` | `YYYY-MM-DD`. Resources are sorted newest first. Shown as "Nov 2026"; add `day:true` to show "3 Nov 2026" |
 | `title` | Also becomes the resource's shareable link (see [Shareable links](#shareable-links)) |
 | `summary` | One short sentence shown under the title |
@@ -136,13 +137,16 @@ To list the event under Resources as well, add a line to `RESOURCES` with `kind:
 
 When fewer than three upcoming events are listed, a "More events coming soon" card fills the space automatically.
 
-### Add press coverage
+### Add news and press coverage
+
+News lives in its own list, `const NEWS`, and shows in the **News** section, not in Resources. Each item uses the same fields as a resource, with `tag:"news"` plus a `type`, the label shown on its card: `Press`, `Recognition`, `Partnership` or `Industry news`. A news item can be a Drive document (it gets a live preview like resources) or a write-up with an image (below).
+
 
 News sites can't be shown inside the site's viewer, because they block it. So each press item gets an on-site write-up with a button linking to the full story, which opens in a new tab.
 
 1. **Image:** add a compressed image (masthead and headline work well) to `const PRESS_IMG`, as a `data:image/webp;base64,…` string so the site stays a single file. A screenshot cropped to about 720 × 450 at WebP quality ~70 is usually 10–30 KB.
 2. **Write-up:** add an entry to `const POSTS`. Copy an existing one, such as `"press-vanguard"`, and edit the text, details and link.
-3. **Resource card:** add a line to `RESOURCES` with `kind:"post"`, `tag:"news"` (or `"article"` for a piece written by NLTN), `photo:PRESS_IMG.yourImage` and `photoPos:"top"`. Add `masthead:true` if the image shows the publication's masthead, so the card's labels don't cover it.
+3. **News card:** add a line to `NEWS` with `kind:"post"`, `tag:"news"`, `type:"Press"`, `photo:PRESS_IMG.yourImage` and `photoPos:"top"`. Add `masthead:true` if the image shows the publication's masthead, so the card's labels don't cover it.
 4. **"As featured in" row:** add a button to `featured-row` with `data-open` set to the item's `id`.
 
 Current coverage: Vanguard, THISDAY (online and print, page 37), Business Report and Love Nigeria Media, all November 2026.
